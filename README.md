@@ -1,4 +1,4 @@
-# Relational Databases — Entity-Relationship Diagrams (Lab 4)
+# Relational Databases — Entity-Relationship Diagrams 
 
 Entity-Relationship Diagrams (ERD) modeling entities, attributes, primary identifiers, and cardinalities across three domain scenarios.
 
